@@ -1,0 +1,4 @@
+# Подставьте свой домен в deploy/.env → SITE_DOMAIN=api.example.com
+{$SITE_DOMAIN:localhost} {
+	reverse_proxy api:8000
+}
