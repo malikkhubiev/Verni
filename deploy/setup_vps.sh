@@ -40,7 +40,6 @@ if [[ -f deploy/vps.env ]]; then
   set +a
   export APP_BASE_URL TELEGRAM_MODE APP_ENV API_PORT SITE_DOMAIN
   export POSTGRES_USER POSTGRES_PASSWORD POSTGRES_DB RESET_DATABASE
-  export MAX_BOT_TOKEN MAX_CHAT_ID
 fi
 
 # На VPS всегда webhook + production, если не задано иное

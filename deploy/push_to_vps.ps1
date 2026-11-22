@@ -33,9 +33,7 @@ tar -czf $archive `
     --exclude=backend/data `
     --exclude=**/__pycache__ `
     --exclude=**/.pytest_cache `
-    --exclude=max_bot/inbox `
-    --exclude=max_bot/history `
-    backend max_bot deploy docker-compose.yml README.md
+    backend deploy docker-compose.yml README.md
 
 ssh $Host "mkdir -p $RemoteDir"
 scp $archive "${Host}:/tmp/life_deploy.tgz"

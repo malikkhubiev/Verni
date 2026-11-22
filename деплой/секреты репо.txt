@@ -1,0 +1,11 @@
+Repository secrets
+Name
+
+Last updated
+Actions
+FTP_PASSWORD
+last week
+FTP_SERVER
+1 hour ago
+FTP_USERNAME
+last week

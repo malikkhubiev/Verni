@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Один скрипт для локальной разработки: backend (TG polling) + MAX-бот.
+"""Один скрипт для локальной разработки: backend (TG polling).
 
     python run_local.py
-    python run_local.py --stats-menu   # сразу прислать меню с кнопками в MAX
+    python run_local.py --reload
 
 Ctrl+C останавливает всё.
 Эквивалент: python start_local.py
@@ -21,13 +21,7 @@ ROOT = Path(__file__).resolve().parent
 def main() -> None:
     # Переиспользуем проверенный лаунчер; этот файл — стабильная точка входа.
     sys.path.insert(0, str(ROOT))
-    # Подмена argv: run_local → start_local
-    argv = [str(ROOT / "start_local.py"), *sys.argv[1:]]
-    # --stats-menu → отправить меню после старта
-    if "--stats-menu" in argv:
-        argv = [a for a in argv if a != "--stats-menu"]
-        argv.append("--menu-once")
-    sys.argv = argv
+    sys.argv = [str(ROOT / "start_local.py"), *sys.argv[1:]]
     runpy.run_path(str(ROOT / "start_local.py"), run_name="__main__")
 
 

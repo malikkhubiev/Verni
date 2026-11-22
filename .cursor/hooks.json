@@ -1,15 +1,4 @@
 {
   "version": 1,
-  "hooks": {
-    "sessionStart": [
-      {
-        "command": "python .cursor/hooks/max_bridge.py sessionStart"
-      }
-    ],
-    "beforeSubmitPrompt": [
-      {
-        "command": "python .cursor/hooks/max_bridge.py beforeSubmitPrompt"
-      }
-    ]
-  }
+  "hooks": {}
 }
