@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.pinterest_token.json
+.pinterest_oauth_state
+
+.pinterest_token_sandbox.json

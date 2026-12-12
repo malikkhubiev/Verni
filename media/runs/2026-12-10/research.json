@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-10",
+  "source": "cursor-agent WebSearch/WebFetch (local HTTP blocked NCBI/Reddit)",
+  "woman_ru": [
+    {
+      "title": "Чувствую, что живу не свою жизнь",
+      "url": "https://www.woman.ru/psycho/socialization/thread-chuvstvuyu-chto-zhivu-ne-svoyu-zhizn-id6425225/",
+      "query": "живу не свою жизнь",
+      "snippet": "Каждый день делаю одни и те же дела, хожу на работу, забочусь о близких, прекрасная семья, замечательный муж и ребёнок, но не покидает ощущение, что проживаю замечательную, но не свою жизнь. Жизнь из «надо»: работать, заботиться, быть хорошей женой, мамой, дочерью."
+    },
+    {
+      "title": "Выгорела и ничего не хочется",
+      "url": "https://www.woman.ru/health/psychology/thread/6212954/",
+      "query": "ничего не хочется",
+      "snippet": "Ощущение полной бесцельности. Раньше куда-то бежала, чего-то хотела — пузырь лопнул. Нет энергии пользоваться возможностями."
+    },
+    {
+      "title": "Ничего не хочу, потеряла себя",
+      "url": "https://www.woman.ru/psycho/socialization/thread-nichego-ne-khochu-poteryala-sebya-id6220222/",
+      "query": "потеряла себя",
+      "snippet": "Много работаю, устаю, выходные как амёба, ничего не хочу делать. Заставить себя не могу. Чувства потеряны."
+    },
+    {
+      "title": "Не «надо», а «хочу»: достигаторский подход подкашивает психику женщины",
+      "url": "https://www.woman.ru/psycho/ne-nado-a-khochu-4-prichiny-pochemu-dostigatorskii-podkhod-podkashivaet-psikhiku-zhenshiny-id697270/",
+      "query": "устала себя заставлять",
+      "snippet": "Жёсткий тайм-менеджмент без восстановления выжигает ресурс. Умение слышать себя начинается с микро-желаний."
+    }
+  ],
+  "reddit": [
+    {
+      "title": "I'm 27 and just realized I have never actually chosen anything in my life for myself",
+      "subreddit": "Life",
+      "score": 329,
+      "url": "https://www.reddit.com/r/Life/comments/1nrqehd/im_27_and_just_realized_i_have_never_actually/",
+      "snippet": "Stood in Target buying shampoo for 20 minutes — not because of options, but because I had no idea what I actually wanted. College, job, apartment, clothes, relationship — all 'appropriate'. Living someone else's script.",
+      "query": "living someone else's life",
+      "preferred_sub": true
+    },
+    {
+      "title": "Feel like I’m not living my life the way I actually want to",
+      "subreddit": "AutismInWomen",
+      "score": 21,
+      "url": "https://www.reddit.com/r/AutismInWomen/comments/1n4od68/feel_like_im_not_living_my_life_the_way_i/",
+      "snippet": "Always pretending so I don’t disappoint people. Don’t know who I am or what I want.",
+      "query": "don't know what I want",
+      "preferred_sub": true
+    }
+  ],
+  "pubmed": [
+    {
+      "pmid": "24981515",
+      "title": "Becoming oneself: the central role of self-concordant goal selection.",
+      "authors": "Sheldon KM",
+      "journal": "Personality and social psychology review",
+      "year": "2014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24981515/",
+      "query": "self-concordance goals"
+    },
+    {
+      "pmid": "11195887",
+      "title": "Self-concordance, goal attainment, and the pursuit of happiness: can there be an upward spiral?",
+      "authors": "Sheldon KM, Houser-Marko L",
+      "journal": "Journal of personality and social psychology",
+      "year": "2001",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11195887/",
+      "query": "self-concordance goals"
+    },
+    {
+      "pmid": "23121496",
+      "title": "The effects of autonomous and controlled regulation of performance-approach goals on well-being: a process model.",
+      "authors": "Gillet N, Lafrenière MA, Vallerand RJ et al.",
+      "journal": "The British journal of social psychology",
+      "year": "2014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23121496/",
+      "query": "autonomous controlled motivation"
+    },
+    {
+      "pmid": "40623601",
+      "title": "Motivation, movement, and vitality: Self-determination theory and its organismic perspective on physical activity as part of human flourishing.",
+      "authors": "Ryan RM",
+      "journal": "Psychology of sport and exercise",
+      "year": "2025",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40623601/",
+      "query": "SDT vitality"
+    }
+  ]
+}
